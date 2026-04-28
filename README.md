@@ -6,6 +6,22 @@ This is the kind of tooling that ML engineers at AV companies like Motional use 
 
 ---
 
+## Screenshots
+
+**BEV (Bird's Eye View) — 35k LiDAR points with 3D bounding boxes**
+![BEV point cloud view](docs/screenshots/av-viz-wide.png)
+
+**3D perspective view — height-colored point cloud with annotation overlays**
+![3D point cloud view](docs/screenshots/av-viz-3d.png)
+
+**Camera hover tooltip**
+![Camera hover tooltip](docs/screenshots/av-viz-hover-camera.png)
+
+**Annotation legend — category counts and toggle bars**
+![Annotation legend](docs/screenshots/av-viz-hover-legend.png)
+
+---
+
 ## What You Can Do With It
 
 - **3D point cloud viewer** — render real LiDAR sweeps (35k–120k points) in the browser with height-based coloring (blue=ground, red=high)
