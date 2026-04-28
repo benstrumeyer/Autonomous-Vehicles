@@ -1,0 +1,11 @@
+node_modules/
+frontend/node_modules/
+backend/.venv/
+backend/__pycache__/
+backend/routers/__pycache__/
+*.pyc
+.env
+_design/
+design.html
+dist/
+.DS_Store
